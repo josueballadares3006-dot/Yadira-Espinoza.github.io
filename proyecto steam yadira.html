@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto STEAM Fase 3</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* HEADER */
+header {
+    background: #020617;
+    padding: 30px;
+    text-align: left;
+    border-left: 8px solid #22c55e;
+}
+
+/* DATOS */
+.info {
+    padding: 15px 30px;
+    border-bottom: 1px solid #22c55e;
+}
+
+/* LÍNEA CENTRAL */
+.timeline {
+    position: relative;
+    margin: 30px;
+    padding-left: 40px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #22c55e;
+}
+
+/* BLOQUES */
+.bloque {
+    margin-bottom: 30px;
+    padding: 15px 20px;
+    background: #020617;
+    border-radius: 10px;
+    position: relative;
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: 0.6s;
+}
+
+.bloque.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* PUNTO */
+.bloque::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 20px;
+    width: 15px;
+    height: 15px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+/* TITULOS */
+h2 {
+    color: #22c55e;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>PROYECTO STEAM FASE 3</h1>
+<p>Exploraci&oacute;n de pigmentos naturales y su aplicaci&oacute;n art&iacute;stica</p>
+</header>
+
+<div class="info">
+<p><strong>Nombre:</strong> Yadira Espinoza</p>
+<p><strong>Curso:</strong> 3ro A Dispositivos</p>
+</div>
+
+<div class="timeline">
+
+<div class="bloque">
+<h2>Inicio del proyecto</h2>
+<p>El proyecto inicia con la investigaci&oacute;n sobre los pigmentos naturales y su origen en la naturaleza.</p>
+<p>Se analizan diferentes materiales como frutas, hojas y ra&iacute;ces para obtener colores.</p>
+<p>Se busca comprender la relaci&oacute;n entre la ciencia y el arte en la creaci&oacute;n de pigmentos.</p>
+<p>Esta fase permite desarrollar curiosidad e inter&eacute;s por el entorno natural.</p>
+</div>
+
+<div class="bloque">
+<h2>Desarrollo experimental</h2>
+<p>En esta etapa se realizan pruebas mezclando materiales naturales con agua.</p>
+<p>Se experimenta con diferentes concentraciones para obtener varios tonos de color.</p>
+<p>Se observan cambios y se registran los resultados obtenidos.</p>
+<p>Esto permite comprender mejor el comportamiento de los pigmentos.</p>
+</div>
+
+<div class="bloque">
+<h2>Aplicaci&oacute;n art&iacute;stica</h2>
+<p>Una vez obtenidos los pigmentos, se procede a utilizarlos en una obra art&iacute;stica.</p>
+<p>Se aplican diferentes t&eacute;cnicas para representar ideas y emociones.</p>
+<p>El arte permite expresar la creatividad utilizando materiales naturales.</p>
+<p>Se demuestra que es posible crear sin contaminar el medio ambiente.</p>
+</div>
+
+<div class="bloque">
+<h2>An&aacute;lisis de resultados</h2>
+<p>Se eval&uacute;a la intensidad y durabilidad de los pigmentos obtenidos.</p>
+<p>Se comparan los resultados con los pigmentos artificiales.</p>
+<p>Se identifican ventajas y limitaciones del uso de materiales naturales.</p>
+<p>Esto ayuda a mejorar el proceso en futuras aplicaciones.</p>
+</div>
+
+<div class="bloque">
+<h2>Importancia</h2>
+<p>El proyecto fomenta el cuidado del medio ambiente mediante el uso de alternativas ecol&oacute;gicas.</p>
+<p>Permite integrar conocimientos de ciencia, arte y tecnolog&iacute;a.</p>
+<p>Desarrolla habilidades como la creatividad, el an&aacute;lisis y el trabajo en equipo.</p>
+<p>Promueve una conciencia responsable sobre el uso de los recursos naturales.</p>
+</div>
+
+</div>
+
+<footer>
+<p>Proyecto STEAM - M&oacute;dulo de Dispositivos</p>
+</footer>
+
+<script>
+// ANIMACIÓN SCROLL
+let bloques = document.querySelectorAll('.bloque');
+
+window.addEventListener('scroll', () => {
+    bloques.forEach(b => {
+        let pos = b.getBoundingClientRect().top;
+        if(pos < window.innerHeight - 50){
+            b.classList.add('visible');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
